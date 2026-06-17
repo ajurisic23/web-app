@@ -1,0 +1,38 @@
+<div class="profil-container" *ngIf="!ucitavanje && korisnik">
+
+  <div class="kartica">
+
+    <h2 class="naslov">Moj profil</h2>
+
+    <div class="podaci">
+      <p><span class="oznaka">Ime:</span> {{ korisnik.ime }} {{ korisnik.prezime }}</p>
+      <p><span class="oznaka">Korisničko ime:</span> {{ korisnik.korisnickoIme }}</p>
+      <p><span class="oznaka">Email:</span> {{ korisnik.email }}</p>
+      <p><span class="oznaka">Uloga:</span> {{ korisnik.tipKorisnika?.naziv }}</p>
+    </div>
+
+    <div class="xp-sekcija">
+
+      <h3 class="xp-naslov">Tvoj napredak</h3>
+
+      <p class="level">Level: <strong>{{ korisnik.level?.naziv }}</strong></p>
+      <p class="xp">Ukupno XP: <strong>{{ korisnik.ukupniXp }}</strong></p>
+
+      <div class="progres-bar">
+        <div class="progres-fill" [style.width.%]="izracunajProgres()"></div>
+      </div>
+
+      <p class="progres-tekst">
+        {{ korisnik.ukupniXp }} / {{ korisnik.level?.xpMax }} XP
+      </p>
+
+    </div>
+
+
+  </div>
+
+</div>
+
+<div *ngIf="ucitavanje" class="ucitavanje">
+  <p>Učitavanje...</p>
+</div>

@@ -1,0 +1,24 @@
+<div class="kod-container">
+
+  <div class="kartica">
+    <h2 class="naslov">Kreiraj kod</h2>
+
+    <form (submit)="kreiraj()" class="kod-form">
+
+      <div class="polje">
+        <label for="naziv">Naziv koda</label>
+        <input id="naziv" type="text" [(ngModel)]="naziv" name="naziv" placeholder="npr. KOD-ABC123">
+      </div>
+
+      <div class="polje">
+        <label for="xp">Vrijednost XP-a</label>
+        <input id="xp" type="number" [(ngModel)]="vrijednostXp" name="xp" placeholder="npr. 100">
+      </div>
+
+      <p *ngIf="greska" class="greska">{{ greska }}</p>
+      <p *ngIf="poruka" class="poruka">{{ poruka }}</p>
+
+      <button type="submit" class="btn-kreiraj">Kreiraj kod</button>
+    </form>
+  </div>
+</div>

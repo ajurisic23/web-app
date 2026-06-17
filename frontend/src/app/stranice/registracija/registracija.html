@@ -1,0 +1,39 @@
+<div class="registracija-container">
+  <h2 class="naslov">Registracija</h2>
+  
+  <form (submit)="registriraj()" class="registracija-form">
+
+ <div class="polje">
+      <label for="ime">Ime</label>
+      <input id="ime" type="text" [(ngModel)]="ime" name="ime">
+    </div>
+
+ <div class="polje">
+      <label for="prezime">Prezime</label>
+      <input id="prezime" type="text" [(ngModel)]="prezime" name="prezime">
+    </div>
+
+ <div class="polje">
+      <label for="korime">Korisničko ime</label>
+      <input id="korime" type="text" [(ngModel)]="korisnickoIme" name="korime">
+    </div>
+
+    <div class="polje">
+      <label for="email">Email</label>
+      <input id="email" type="email" [(ngModel)]="email" name="email">
+    </div>
+
+    <div class="polje">
+      <label for="lozinka">Lozinka</label>
+      <input id="lozinka" type="password" [(ngModel)]="lozinka" name="lozinka">
+    </div>
+
+    <p *ngIf="greska" class="greska">{{ greska }}</p>
+
+    <button type="submit" class="btn-registracija">Registriraj se</button>
+  </form>
+
+  <p class="prijava">
+    Imaš račun? <a routerLink="/prijava">Prijavi se</a>
+  </p>
+</div>

@@ -1,0 +1,19 @@
+<header class="header">
+
+  <div class="logo">
+    <span>RAMPU LEAGUE</span>
+  </div>
+
+  <nav class="navigacija" *ngIf="korisnik">
+    <a routerLink="/profil" routerLinkActive="aktivno">Profil</a>
+    <a routerLink="/leaderboard" routerLinkActive="aktivno">Leaderboard</a>
+
+    <a *ngIf="jeStudent()" routerLink="/iskoristi" routerLinkActive="aktivno">Iskoristi kod</a>
+    <a *ngIf="jeProfesor()" routerLink="/kreiraj" routerLinkActive="aktivno">Kreiraj kod</a>
+  </nav>
+
+  <div class="korisnik-info" *ngIf="korisnik">
+    <button class="btn-odjava" (click)="odjava()">Odjavi se</button>
+  </div>
+
+</header>

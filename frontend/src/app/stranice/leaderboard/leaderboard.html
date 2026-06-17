@@ -1,0 +1,28 @@
+<div class="leaderboard-container" *ngIf="!ucitavanje">
+  <h2 class="naslov">Leaderboard</h2>
+  <table class="tabela">
+  <thead>
+    <tr>
+      <th>Redni br.</th>
+      <th>Korisničko ime</th>
+      <th>Ime i prezime</th>
+      <th>Level</th>
+      <th>XP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let korisnik of korisnici; let i = index" 
+        [class.istaknuto]="jePrijavljeni(korisnik.id)">
+      <td>{{ i + 1 }}</td>
+      <td>{{ korisnik.korisnickoIme }}</td>
+      <td>{{ korisnik.ime }} {{ korisnik.prezime }}</td>
+      <td>{{ korisnik.level?.naziv }}</td>
+      <td>{{ korisnik.ukupniXp }}</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div *ngIf="ucitavanje" class="ucitavanje">
+  <p>Učitavanje...</p>
+</div>

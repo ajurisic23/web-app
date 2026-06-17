@@ -1,0 +1,95 @@
+.iskoristi-kod-kontejner {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.kartica {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 35px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.naslov {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.podtekst {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.kod-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.polje {
+  display: flex;
+  flex-direction: column;
+
+  label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #424242;
+  }
+
+  input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+
+    &::placeholder {
+      color: #aaa;
+    }
+
+    &:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    }
+  }
+}
+
+.greska {
+  color: #d9534f;
+  font-size: 14px;
+  margin: 0;
+}
+
+.poruka {
+  color: #28a745;
+  font-size: 14px;
+  margin: 0;
+}
+
+.btn-kreiraj {
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+
+  &:hover {
+    background: #0056b3;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}

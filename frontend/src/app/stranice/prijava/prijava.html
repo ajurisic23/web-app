@@ -1,0 +1,24 @@
+<div class="prijava-container">
+  <h2 class="naslov">Prijava</h2>
+  
+  <form (submit)="prijaviSe()" class="prijava-form">
+
+    <div class="polje">
+      <label for="email">Email</label>
+      <input id="email" type="email" [(ngModel)]="email" name="email">
+    </div>
+
+    <div class="polje">
+      <label for="lozinka">Lozinka</label>
+      <input id="lozinka" type="password" [(ngModel)]="lozinka" name="lozinka">
+    </div>
+
+    <p *ngIf="greska" class="greska">{{ greska }}</p>
+
+    <button type="submit" class="btn-prijava">Prijavi se</button>
+  </form>
+
+  <p class="registracija-link">
+    Nemaš račun? <a routerLink="/registracija">Registriraj se</a>
+  </p>
+</div>

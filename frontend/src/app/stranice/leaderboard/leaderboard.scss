@@ -1,0 +1,90 @@
+.leaderboard-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.naslov {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+
+  thead {
+    background: #3db0f2;
+
+    th {
+      padding: 15px;
+      text-align: left;
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  tbody {
+
+    tr {
+      border-bottom: 1px solid #f0f0f0;
+      transition: background 0.2s;
+
+      &:hover {
+        background: #f8f9fa;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      &.istaknuto {
+        background: linear-gradient(90deg, #5abdf7, #5ad3ab);
+  font-weight: 600;
+  box-shadow: inset 4px 0 0 #5ad3ab;
+
+        &:hover {
+          background: linear-gradient(90deg, #cbcbcb, #5ad3ab);
+        }
+
+        td {
+          color: #2c3e50;
+        }
+      }
+    }
+
+    td {
+      padding: 14px 15px;
+      color: #333;
+      font-size: 15px;
+
+      &:first-child {
+        font-weight: 600;
+        color: #007bff;
+        width: 50px;
+      }
+
+      &:last-child {
+        font-weight: 600;
+        color: #28a745;
+      }
+    }
+  }
+}
+
+.ucitavanje {
+  text-align: center;
+  color: #007bff;
+  margin-top: 100px;
+  font-size: 16px;
+}

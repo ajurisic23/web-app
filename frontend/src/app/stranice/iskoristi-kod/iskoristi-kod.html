@@ -1,0 +1,29 @@
+<div class="iskoristi-kod-kontejner">
+ <div class="kartica">
+  <h2 class="naslov">Iskoristi kod</h2>
+  <p class="podtekst">Unesite svoj kod ispod kako biste preuzeli XP.</p>
+
+  <form (ngSubmit)="iskoristi()" class="kod-form">
+    <div class="polje">
+      <label for="nazivKoda">Naziv koda:</label>
+      <input 
+        type="text" 
+        id="nazivKoda" 
+        name="nazivKoda" 
+        [(ngModel)]="naziv" 
+        placeholder="Npr. jYk5tr4"
+      />
+    </div>
+
+    <div *ngIf="greska" class="greska">
+      {{ greska }}
+    </div>
+
+    <div *ngIf="poruka" class="poruka">
+      {{ poruka }}
+    </div>
+
+    <button type="submit" class="btn-kreiraj">Iskoristi kod</button>
+  </form>
+  </div>
+</div>
